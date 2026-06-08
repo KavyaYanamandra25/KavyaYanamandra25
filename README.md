@@ -84,28 +84,6 @@ I'm a passionate **Software Engineer** with **3 years of experience** specializi
   </a>
 </p>
 
----
-
-## GitHub Stats
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=KavyaYanamandra25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavyaYanamandra25&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180em" />
-
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KavyaYanamandra25&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KavyaYanamandra25&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&row=1" />
-</div>
 
 ---
 
