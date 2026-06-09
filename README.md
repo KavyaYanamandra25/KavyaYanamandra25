@@ -18,7 +18,7 @@
 
 I'm a passionate **Software Engineer** with **3 years of experience** specializing in Python development, ETL pipelines, and cross-platform applications. I love turning complex data challenges into clean, elegant solutions.
 
-- Currently building **ETL pipelines & desktop applications** with Python
+- Currently building **ETL pipelines & Desktop applications** with Python
 - Exploring **React Native** for cross-platform mobile development
 - Fun fact: I communicate with hardware firmware using serial protocols (GXDLMS/GXSerial)
 - I believe clean code is not just a practice, it's an art form
